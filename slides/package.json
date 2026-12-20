@@ -6,7 +6,12 @@
     "export": "slidev export slides.md"
   },
   "devDependencies": {
+    "@slidev/addon-comark": "^53.5.1",
     "@slidev/cli": "latest",
     "@slidev/theme-default": "^0.25.0"
+  },
+  "overrides": {
+    "dompurify": "3.5.1",
+    "image-size": "2.0.3"
   }
 }
