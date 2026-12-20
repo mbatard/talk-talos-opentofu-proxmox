@@ -64,7 +64,7 @@ npm install
 npm run dev
 ```
 
-> Requiert Node.js >= 20.12.0
+> Requiert Node.js >= 22.22.0
 
 ### Option 2 — Version HTML autonome
 

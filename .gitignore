@@ -75,4 +75,5 @@ openai/
 *.conversation.md
 *.llm.md
 
-ssh
+# Local scripts
+sbx-*.sh
