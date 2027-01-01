@@ -51,7 +51,7 @@ Ce talk s'adresse à toute personne qui opère ou souhaite opérer des clusters 
 
 ## 🖥️ Slides en ligne
 
-- **Slides** : https://talks.calmops.fr/talk-talos-opentofu-proxmox_2026_CloudNativeAixMarseille.html
+- **Slides** : https://talks.calmops.fr/talos-opentofu-proxmox_2026_CloudNativeAixMarseille.html
 - **Sources** : https://github.com/mbatard/talk-talos-opentofu-proxmox
 
 ## 🚀 Lancer les slides
@@ -133,7 +133,7 @@ Des scripts de préparation sont disponibles dans `opentofu/talos/scripts/prereq
 
 ## 🔗 Pour aller plus loin
 
-- [Slides en ligne](https://talks.calmops.fr/talk-talos-opentofu-proxmox_2026_CloudNativeAixMarseille.html)
+- [Slides en ligne](https://talks.calmops.fr/talos-opentofu-proxmox_2026_CloudNativeAixMarseille.html)
 - [Sources du talk (GitHub)](https://github.com/mbatard/talk-talos-opentofu-proxmox)
 - [talos.dev](https://www.talos.dev) — Documentation officielle Talos
 - [factory.talos.dev](https://factory.talos.dev) — Image Factory (extensions)
